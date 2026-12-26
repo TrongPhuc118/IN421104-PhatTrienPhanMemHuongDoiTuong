@@ -69,3 +69,5 @@ Mỗi `// TODO x.y` trong mã nguồn thuộc một nhiệm vụ của đề bà
 ## Quy ước nộp bài
 
 Nhánh `ch05/<MSSV>`, commit theo Conventional Commits viết bằng tiếng Anh, mở Pull Request về `main` và tag giảng viên.
+
+![alt text](image.png)
