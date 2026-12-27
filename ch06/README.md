@@ -55,7 +55,7 @@ Kết quả chạy `dotnet test EduHub.sln --collect:"XPlat Code Coverage" --res
 ```bash
 # Chạy toàn bộ test + đo coverage
 dotnet test EduHub.sln --collect:"XPlat Code Coverage" --results-directory ./coverage
-![alt text](image.png)
+
 # Build Docker image multi-stage
 docker build -f EduHub.API/Dockerfile -t eduhub-api .
 docker images eduhub-api
@@ -66,5 +66,9 @@ docker compose up -d --build
 curl http://localhost:8080/healthz
 # Swagger UI: http://localhost:8080/swagger
 ```
-![alt text](image-1.png)
-![alt text](image-2.png)
+
+## Ảnh minh chứng
+
+![Kết quả dotnet test](image.png)
+![Kết quả docker compose ps](image-1.png)
+![Giao diện Swagger UI](image-2.png)
